@@ -1,0 +1,22 @@
+{
+  "name": "tire-money",
+  "version": "1.0.0",
+  "description": "A comic-book drift game with ridiculous smoke. Three.js, no game engine, one HTML file.",
+  "license": "MIT",
+  "homepage": "https://tire-money.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/DanteboIz420/tire-money.git" },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "node test/physics.mjs 0 && node test/physics.mjs 1 && node test/physics.mjs 2",
+    "test:physics": "node test/physics.mjs 0 & node test/physics.mjs 1 & node test/physics.mjs 2 & wait",
+    "deploy": "node build.mjs --web https://tire-money.vercel.app && npx --yes vercel@69.6.1 deploy --prod --yes --cwd web"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  }
+}
